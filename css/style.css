@@ -1,0 +1,66 @@
+.cube {
+  width: 100px;
+  height: 100px;
+  background-color: rgb(232, 157, 157);
+}
+/*
+透過css寫動畫，跟ＡＥ邏輯相通
+固定語法
+1.@keyframes＋動畫名稱（好辨識且好管理）
+2.一定要有大括號{}
+3.大括號裡面就是動畫時間
+時間點可以用from{}，to{}＝>從一開始的狀態到最後的完成狀態
+時間可以用百分比 0~100%
+0 {狀態一}
+20{狀態二}
+70{狀態三}
+100{狀態四}
+4.去w3s看看有哪些可以用，vscode只要輸入transform＝>就會提示可用的變形效果
+*/
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(90deg);
+  }
+}
+/*（倍數）*/
+@keyframes scale{
+  0%{
+    transform: scale(1);
+  }
+  50%{
+    transform: scale(3);
+  }
+   100%{
+    transform: scale(1);
+  }
+}
+/*
+誰要引用動畫，幾秒內要跑完
+寫完動畫後，想使用動畫的物件必須多寫上
+animation：動畫名稱 秒數
+infinite是無限
+duration
+*/
+/*infinitete重複*/
+.cube {
+  animation: rotate 2s linear infinite;
+}
+
+.cube_red {
+  background-color: rgb(232, 157, 157);
+  animation: scale 2s linear;
+}
+
+.cube_org {
+  background-color: rgb(243, 179, 61);
+
+}
+.cube_green{
+  background-color: rgb(56, 226, 105);
+}
+.cube_blue{
+  background-color: rgb(56, 107, 226);
+}
