@@ -1,15 +1,88 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-Hant">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <link href="./css/style.css" rel="stylesheet" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#c8a988">
+    <meta name="description" content="溪北六興宮線上擲筊，誠心祈求指引。">
+    <title>線上擲筊｜溪北六興宮</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
   </head>
   <body>
-    <div class="cube cube_red">紅方形</div>
-    <div class="cube cube_org">橘方形</div>
-    <div class="cube cube_green">綠方形</div>
-    <div class="cube cube_blue">藍方形</div>
+    <main class="page" id="top">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="溪北六興宮首頁">
+          <img src="img/temple-logo.png" alt="溪北六興宮">
+        </a>
+        <button class="menu-toggle" type="button" aria-label="開啟導覽選單" aria-expanded="false" aria-controls="site-menu">
+          <img src="img/icon-menu.svg" alt="">
+        </button>
+        <nav class="site-menu" id="site-menu" aria-label="主要導覽" hidden>
+          <a href="#sitemap">廟宇簡介</a>
+          <a href="#sitemap">服務項目</a>
+          <a href="#sitemap">點燈祈福</a>
+          <a href="#sitemap">最新消息</a>
+          <a href="#fortune">線上擲筊</a>
+          <a href="#contact">聯絡我們</a>
+        </nav>
+      </header>
+
+      <section class="title-section" aria-labelledby="page-title">
+        <p class="title-watermark" aria-hidden="true">TOSS<br>ONLINE</p>
+        <h1 id="page-title"><span>線</span><span>上</span><span>擲</span><span>筊</span></h1>
+        <p class="breadcrumb"><a href="#top">HOME</a> / TOSS ONLINE</p>
+      </section>
+
+      <p class="introduction">
+        請虔誠地在心中默念您的姓名、出生年月日、住址後，誠心祈求正黑面三媽，指點迷津，將心中想請教的事情說明後，再點選開始求籤按鈕進行線上求籤。
+      </p>
+
+      <section class="fortune" id="fortune" aria-label="線上擲筊">
+        <div class="fortune-visual">
+          <img class="fortune-image" src="img/toss.png" alt="紅色籤筒中插著籤枝">
+        </div>
+        <button class="start-button" type="button">開始求籤</button>
+      </section>
+
+      <section class="sitemap" id="sitemap" aria-labelledby="sitemap-title">
+        <h2 id="sitemap-title">SITEMAP</h2>
+        <nav class="sitemap-links" aria-label="網站導覽">
+          <a href="#top">廟宇簡介</a>
+          <a href="#contact">服務項目</a>
+          <a href="#contact">點燈祈福</a>
+          <a href="#contact">以糧代金</a>
+          <a href="#contact">餐飲服務</a>
+          <a href="#contact">最新消息</a>
+          <a href="#fortune">線上擲筊</a>
+          <a href="#contact">聯絡我們</a>
+        </nav>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">溪北六興宮服務資訊</h2>
+        <ul class="contact-list">
+          <li><img src="img/icon-phone.svg" alt=""><a href="tel:053771680">05-3771680　‧　05-3771042</a></li>
+          <li><img src="img/icon-fax.svg" alt=""><span>05-3774959</span></li>
+          <li><img src="img/icon-pin.svg" alt=""><span>616嘉義縣新港鄉溪北村65號</span></li>
+          <li><img src="img/icon-mail.svg" alt=""><a href="mailto:3771680@gmail.com">3771680@gmail.com</a></li>
+        </ul>
+      </section>
+
+      <div class="social-links" role="group" aria-label="社群平台">
+        <span><img src="img/icon-fb.jpg" alt="Facebook"></span>
+        <span><img src="img/icon-messenger.jpg" alt="Messenger"></span>
+        <span><img src="img/icon-line.jpg" alt="LINE"></span>
+      </div>
+
+      <button class="back-to-top" type="button" aria-label="返回頁面頂端">
+        <img src="img/gotop.svg" alt="">
+      </button>
+
+      <footer class="site-footer">
+        <p>2021 © 溪北六興宮 |</p>
+        <p>Designed By 耘想科技網頁設計</p>
+      </footer>
+    </main>
   </body>
 </html>
